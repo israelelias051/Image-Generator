@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alpaca Image Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ALPACA GENERATOR</h1>
+
+      <div class="generator-layout">
+        <section class="preview-container">
+          <div id="alpaca-img-stack">
+            <img
+              id="layer-backgrounds"
+              src="assets/backgrounds/blue50.png"
+              alt="Backgrounds"
+            />
+            <img id="layer-neck" src="assets/neck/default.png" alt="Neck" />
+            <img id="layer-nose" src="assets/nose.png" alt="Nose" />
+            <img id="layer-mouth" src="assets/mouth/default.png" alt="Mouth" />
+            <img id="layer-eyes" src="assets/eyes/default.png" alt="Eyes" />
+            <img id="layer-hair" src="assets/hair/default.png" alt="Hair" />
+            <img id="layer-leg" src="assets/leg/default.png" alt="Leg" />
+            <img
+              id="layer-accessories"
+              src="assets/accessories/earings.png"
+              alt="Accessories"
+            />
+          </div>
+
+          <div class="action-buttons">
+            <button id="btn-random">🔀 Randomize</button>
+            <button id="btn-download">🖼️ Download</button>
+          </div>
+        </section>
+
+        <section class="controls">
+          <div class="category-section">
+            <h3>Accessorize the Alpaca's</h3>
+            <div id="category-buttons" class="button-grid">
+              <button class="active">Hair</button>
+              <button>Ears</button>
+              <button>Eyes</button>
+              <button>Mouth</button>
+              <button>Neck</button>
+              <button>Leg</button>
+              <button>Accessories</button>
+              <button>backgrounds</button>
+            </div>
+          </div>
+
+          <div class="style-section">
+            <h3>Style</h3>
+            <div id="style-buttons" class="button-grid">
+              <button class="active">Default</button>
+              <button>Curls</button>
+              <button>Short</button>
+              <button>Bang</button>
+              <button>Elegant</button>
+              <button>Quiff</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
