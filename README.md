@@ -4,16 +4,16 @@ A fun, interactive web application that allows users to customize their own alpa
 
 # Features
 
-_Customization_: Change hair, ears, eyes, mouth, neck, legs, and accessories.
-_Dynamic Backgrounds_: Choose from a variety of colors to match your alpaca's vibe.
-_Randomize_: Generate a completely unique alpaca with one click.
-_Download_: Export your creation as a PNG image using the HTML5 Canvas API.
+Customization: Change hair, ears, eyes, mouth, neck, legs, and accessories.
+Dynamic Backgrounds: Choose from a variety of colors to match your alpaca's vibe.
+Randomize: Generate a completely unique alpaca with one click.
+Download: Export your creation as a PNG image using the HTML5 Canvas API.
 
 # Technologies Used
 
-_HTML5_: Semantic structure and image layering.
-_CSS3_: Flexbox layout and responsive design.
-_JavaScript_: DOM manipulation and Canvas API for image processing.
+HTML5: Semantic structure and image layering.
+CSS3: Flexbox layout and responsive design.
+JavaScript: DOM manipulation and Canvas API for image processing.
 
 # How to Use
 
